@@ -56,7 +56,13 @@ Este trabalho foi elaborado com os seguintes objetivos de aprendizagem:
 
 ---
 
-## 📁 Estrutura de Diretórios
+## � Diagrama UML
+
+![Diagrama UML](docs/Diagrama%20SImpleBank.png)
+
+---
+
+## �📁 Estrutura de Diretórios
 
 ```
 SimpleBank/
