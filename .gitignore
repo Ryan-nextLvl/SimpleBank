@@ -1,0 +1,18 @@
+# Compilados Java
+*.class
+
+# Pacotes
+*.jar
+*.war
+*.ear
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
